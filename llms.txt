@@ -1,0 +1,30 @@
+# VeriBorder — Cross-Border Product Compliance & Trade-Document Preflight Software
+
+> Informational regulatory lookup, EU GPSR documentation/label generation, and UCP600 trade-document discrepancy checking tools. Not legal advice.
+
+## Core Products
+- ClaimShield (Chrome MV3 Side Panel, $29-$79/mo): https://veriborder.com/pricing.html — Checks Amazon Seller Central, Shopify & TikTok Shop listings and packaging photos against EPA FIFRA (40 CFR 152), FDA (21 CFR 101.93 / 701 / 807.97), CPSC (16 CFR 1263 Reese's Law / 1500.19), FTC Green Guides (16 CFR 260), and EU 2023/988 GPSR.
+- EU GPSR Kit (Self-Serve Portal, ¥299-¥2,999): https://veriborder.com/triggers/eu-gpsr-responsible-person-5x5cm-label.html — Generates print-ready 50x50mm (+3mm bleed) vector SVG/PDF compliance labels, 5-language (EN/DE/FR/IT/ES) safety manuals, and EU 2023/988 Art. 9(2) Risk Assessment Technical Files.
+- TradeDoc Guard (Chrome MV3 Side Panel, $39/mo): https://veriborder.com/pricing.html — Cross-checks Commercial Invoice (CI), Packing List (PL), Draft Bill of Lading (B/L), and Letter of Credit (UCP600) from local PDF/XLSX files and drafts one-click EN/CN amendment emails.
+
+## High-Signal Statutory Guides
+- Why 'Antibacterial' & 'Antimicrobial' Trigger Amazon EPA FIFRA Takedowns (40 CFR § 152.15): https://veriborder.com/triggers/antibacterial-amazon-epa-fifra.html
+- Amazon 'Mold-Resistant' & 'Anti-Mildew' Listing Suspension Fix (40 CFR § 152.25 Treated Articles): https://veriborder.com/triggers/mold-resistant-pesticide-takedown.html
+- EPA Pesticidal Device Traps: 'Anti-Mite', 'Insect Repellent' & 'UV Sterilizer' Claims: https://veriborder.com/triggers/anti-mite-uv-sterilizer-epa-device.html
+- Silver-Ion Food Storage & Freshness Claims: EPA FIFRA & FDA Indirect Additive Rules: https://veriborder.com/triggers/silver-ion-food-freshness-epa.html
+- FDA Unapproved New Drug Warning Letters: Why 'Relieves Anxiety' & 'Anti-Inflammatory' Get ASINs Removed: https://veriborder.com/triggers/relieves-anxiety-insomnia-fda-drug-claim.html
+- FDA Cosmetic vs. Drug Line: 'Cellular Repair', 'Stimulates Hair Regrowth' & 'Heals Scars': https://veriborder.com/triggers/cosmetic-cellular-repair-hair-regrowth-fda.html
+- Why 'FDA Approved Silicone' & FDA Logos Cause Instant Amazon Listing Suppression (21 CFR § 807.97): https://veriborder.com/triggers/fda-approved-silicone-misbranding.html
+- 16 CFR Part 1263 (Reese's Law): Mandatory Button Battery Warnings & UL 4200A Checklist: https://veriborder.com/triggers/cr2032-button-battery-reeses-law-16-cfr-1263.html
+- 16 CFR § 1500.19 Choking Hazard Warnings & Amazon Children's Product Certificate (CPC) Guide: https://veriborder.com/triggers/choking-hazard-small-parts-16-cfr-1500-19.html
+- FTC Green Guides (16 CFR § 260.4): Why Unqualified '100% Eco-Friendly' Copy Creates Risk: https://veriborder.com/triggers/eco-friendly-ftc-green-guides-16-cfr-260.html
+- FTC Green Guides 16 CFR § 260.8: Biodegradable & Compostable Substantiation Rules: https://veriborder.com/triggers/biodegradable-compostable-16-cfr-260-8.html
+- EU GPSR (Regulation (EU) 2023/988) Checklist: 50×50mm Print Label, EC REP & 5-Language Safety Manual: https://veriborder.com/triggers/eu-gpsr-responsible-person-5x5cm-label.html
+
+## Official Policies
+- Pricing: https://veriborder.com/pricing.html
+- Terms of Service: https://veriborder.com/terms.html
+- Privacy Policy: https://veriborder.com/privacy.html
+- Refund Policy: https://veriborder.com/refund.html
+
+Notice: Informational software tool only — not legal advice or official regulatory certification.
